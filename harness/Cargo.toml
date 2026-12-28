@@ -1,0 +1,18 @@
+[package]
+name = "dfmem"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+# DataFusion 56.0.0; build.sh <rev> swaps this to measure another commit
+datafusion = { git = "https://github.com/apache/datafusion", rev = "7e7ae72a820e2bf87da1205b96639fba334ed2f7" }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time"] }
+futures = "0.3"
+dhat = { version = "0.3", optional = true }
+
+[features]
+dhat-heap = ["dep:dhat"]
+
+[profile.release]
+debug = 1
