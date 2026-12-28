@@ -1,0 +1,36 @@
+
+##### stragg16: heap at global max = 82.7 MB
+   45.4 MB  (other)
+    7.6 MB  decode_page @ src/file/serialized_reader.rs:446:36
+    7.6 MB  with_capacity @ src/builder/generic_bytes_builder.rs:40:28
+    7.0 MB  next_buffer @ src/coalesce/byte_view.rs:975:9
+    2.3 MB  push @ src/spill/mod.rs:251:31
+    2.2 MB  append_value @ physical-expr-common/src/binary_view_map.rs:538:30
+    1.5 MB  with_capacity @ arrow/buffer/view_buffer.rs:27:20
+
+##### stragg100: heap at global max = 134.8 MB
+   45.1 MB  (other)
+   17.9 MB  with_capacity @ src/builder/generic_bytes_builder.rs:40:28
+   14.0 MB  append_value @ physical-expr-common/src/binary_view_map.rs:538:30
+    8.3 MB  update_batch @ functions-aggregate/src/string_agg.rs:364:21
+    8.3 MB  {closure#2}> @ hashbrown-0.17.2/src/raw.rs:965:24
+    8.0 MB  append_value @ physical-expr-common/src/binary_view_map.rs:543:20
+    7.6 MB  decode_page @ src/file/serialized_reader.rs:446:36
+
+##### sort300: heap at global max = 193.3 MB
+   59.5 MB  decode_page @ src/file/serialized_reader.rs:446:36
+   56.0 MB  gc_with_max_buffer_size @ src/array/byte_view_array.rs:558:32
+   40.8 MB  (other)
+   20.6 MB  {closure#3}>> @ src/buffer/scalar.rs:232:26
+   14.0 MB  gc_with_max_buffer_size @ src/array/byte_view_array.rs:563:18
+    0.5 MB  with_capacity @ arrow/buffer/view_buffer.rs:27:20
+    0.4 MB  new @ src/sorts/builder.rs:81:22
+
+##### join100: heap at global max = 168.0 MB
+   68.8 MB  (other)
+   43.2 MB  next_buffer @ src/coalesce/byte_view.rs:975:9
+   34.4 MB  decode_page @ src/file/serialized_reader.rs:446:36
+    8.2 MB  {closure#2}>> @ src/buffer/scalar.rs:232:26
+    5.8 MB  ensure_capacity @ src/coalesce/byte_view.rs:104:24
+    4.3 MB  push @ src/spill/mod.rs:251:31
+    1.5 MB  with_capacity @ arrow/buffer/view_buffer.rs:27:20

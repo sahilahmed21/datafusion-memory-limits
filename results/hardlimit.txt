@@ -1,0 +1,7 @@
+stragg pool=16 hard=40MB  exit=134  memory allocation of 21317835 bytes failed
+stragg pool=16 hard=70MB  exit=134  memory allocation of 64 bytes failed
+stragg pool=16 hard=130MB  exit=0 "status":"ok" 
+join pool=100 hard=100MB  exit=134  memory allocation of 131072 bytes failed
+join pool=100 hard=1200MB  exit=0 "status":"error" 
+sort pool=100 hard=100MB partitions=1 exit=134  memory allocation of 720896 bytes failed
+sort pool=100 hard=200MB partitions=1 exit=0 "status":"ok" 
